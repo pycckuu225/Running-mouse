@@ -1,0 +1,14 @@
+Moving mouse Thread start      time is [  19:11:09.521359700  ]
+dy = 1      time is [  19:11:09.528358600  ]
+Control Mouse Thread start      time is [  19:11:09.580361300  ]
+dx = -1      time is [  19:11:09.759360300  ]
+dy = -1      time is [  19:11:09.788359900  ]
+dy = 1      time is [  19:11:10.042389400  ]
+moving detected ( expected=(50, 720) , real=(45, 727) , deviation=(5, 7))      time is [  19:11:10.210361  ]
+Control Mouse Thread stopped      time is [  19:11:10.211362100  ]
+MovingMouse interrupted      time is [  19:11:10.211362100  ]
+program is stopped      time is [  19:11:10.211362100  ]
+seconds of working: 0
+count of bounce: 4
+
+speed was = 10, delay was = 1

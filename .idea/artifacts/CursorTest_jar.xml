@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="CursorTest:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/CursorTest_jar</output-path>
+    <root id="archive" name="CursorTest.jar">
+      <element id="module-output" name="CursorTest" />
+    </root>
+  </artifact>
+</component>
